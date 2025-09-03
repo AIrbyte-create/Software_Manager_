@@ -1,0 +1,86 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<?import java.lang.*?>
+<?import javafx.geometry.*?>
+<?import javafx.scene.control.*?>
+<?import javafx.scene.layout.*?>
+<?import javafx.scene.text.*?>
+
+<BorderPane prefHeight="600" prefWidth="800" xmlns="http://javafx.com/javafx/8" xmlns:fx="http://javafx.com/fxml/1" fx:controller="com.example.software_manager.Controller">
+    <top>
+        <VBox alignment="CENTER" prefHeight="50.0" prefWidth="823.0">
+           <children>
+               <Label text="Software-Center">
+                   <font>
+                       <Font size="36" />
+                   </font>
+               </Label>
+           </children>
+        </VBox>
+    </top>
+
+    <center>
+        <HBox spacing="12">
+            <padding>
+                <Insets bottom="10" left="10" right="10" top="10" />
+            </padding>
+            <children>
+                <VBox spacing="8" HBox.hgrow="ALWAYS">
+                   <children>
+                       <Label text="Software:" />
+                       <ListView fx:id="lvSoftware" prefHeight="400" prefWidth="350" />
+                       <HBox spacing="8">
+                          <children>
+                              <Button fx:id="btLoadCSV" text="Load CSV" />
+                              <Button fx:id="btSaveCSV" text="Save CSV" />
+                          </children>
+                       </HBox>
+                   </children>
+                </VBox>
+
+                <VBox prefWidth="420" spacing="6">
+   <children>
+                       <GridPane hgap="10" vgap="6">
+                           <columnConstraints>
+                               <ColumnConstraints halignment="RIGHT" minWidth="120" />
+                               <ColumnConstraints hgrow="ALWAYS" />
+                           </columnConstraints>
+   
+                           <children>
+                               <Label text="Type:" GridPane.columnIndex="0" GridPane.rowIndex="0" />
+                               <TextField fx:id="tfType" GridPane.columnIndex="1" GridPane.rowIndex="0" />
+   
+                               <Label text="Name:" GridPane.columnIndex="0" GridPane.rowIndex="1" />
+                               <TextField fx:id="tfName" GridPane.columnIndex="1" GridPane.rowIndex="1" />
+   
+                               <Label text="Path:" GridPane.columnIndex="0" GridPane.rowIndex="2" />
+   
+                               <Label fx:id="laAdditionalInfo" text="Rating:" GridPane.columnIndex="0" GridPane.rowIndex="3" />
+                               <TextField fx:id="tfRating" GridPane.columnIndex="1" GridPane.rowIndex="3" />
+                        <Text fx:id="LanguageCreative" strokeType="OUTSIDE" strokeWidth="0.0" text="Programming-Language:" GridPane.rowIndex="4" />
+                        <TextField fx:id="tfPath" GridPane.columnIndex="1" GridPane.rowIndex="2" />
+                        <TextField fx:id="tfLanguageCreative" GridPane.columnIndex="1" GridPane.rowIndex="4" />
+                           </children>
+                     <rowConstraints>
+                        <RowConstraints />
+                        <RowConstraints />
+                        <RowConstraints />
+                        <RowConstraints />
+                        <RowConstraints minHeight="10.0" prefHeight="30.0" />
+                     </rowConstraints>
+                       </GridPane>
+   
+                       <HBox alignment="CENTER_LEFT" spacing="8">
+      <children>
+                              <Button fx:id="btSaveEdit" text="Add" />
+                              <Button fx:id="btClearForm" text="Clear Form" />
+                              <Button fx:id="btDelete" text="Delete" />
+      </children>
+                       </HBox>
+   </children>
+                </VBox>
+            </children>
+        </HBox>
+
+    </center>
+</BorderPane>
